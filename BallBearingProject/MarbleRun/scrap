@@ -1,0 +1,30 @@
+/******************************************************************/
+//                                  gradient , banking , direction
+translate([  0 , 0 , 0 ])  rotate([ -15 , 0 , 30  ]) rail( 25 );
+
+
+
+
+//                             gradient , banking , direction
+translate([  0 , 0 , 0 ])  rotate([ 0 ,0 , 0  ]) rail( 25 );
+
+turn(60);
+turn(-30);
+
+
+
+/******************************************************************/
+
+module gutter( length, gradient , direction ){
+    
+    
+    translate([  0 , 0 , 0 ])  rotate([ -1.0 * gradient ,0 , 180 + direction  ]) rail( length );
+    
+}
+
+/******************************************************************/
+/******************************************************************/
+
+//translate([  0 , 0 , 0 ])  rotate([ 15 ,0 , 210  ]) rail( 25 );
+
+translate([  0 , 0 , 0 ]) gutter(25,-15,30);
